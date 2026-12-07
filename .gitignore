@@ -1,0 +1,10 @@
+# Never commit firmware binaries, flash backups, or private VPN/Wi-Fi configs
+release/
+*.trx
+*.bin
+*.key
+*.psk
+*.conf
+*.tar.gz
+CREDENTIALS*
+*secret*
